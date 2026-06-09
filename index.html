@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>newlop91</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
+        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.2/css/font-awesome.css"
+        integrity="sha512-ITS8GbPjCRA7c/PBl6Kqb9XjvQbKMBXpzEmpi7BgRwf6mUCySmHbF9opWfVUQvbdiYouDYxhxttWS+wyq4l+Ug=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+  
+  <style>
+  	.upload-btn {
+      display: flex;
+    align-items: center;
+    justify-content: center;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 999;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: white;
+}
+
+  
+  </style>
+
+<body>
+  <a class="upload-btn" target='_blank' href='https://docs.google.com/forms/d/e/1FAIpQLSdd91Yy_VCpozDen3Yeb1r_srhrFoKsnVDX9XVkNBHeXLb-2Q/viewform?usp=header' >
+  <i class="fa fa-upload"></i>
+</a>
+
+    <div id="carouselExampleIndicators" class="carousel slide mb_3" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="4"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="6"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="bg-carousel bg_carousel1 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/1796747_584768184951595_472499809_o.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item">
+                <div class="bg-carousel bg_carousel2 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/HHD_2304-scaled.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item">
+                <div class="bg-carousel bg_carousel3 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/DSC04183-scaled.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item ">
+                <div class="bg-carousel bg_carousel4 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/DSC01723-scaled.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item">
+                <div class="bg-carousel bg_carousel5 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/175958_469634626413398_1594867730_o.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item">
+                <div class="bg-carousel bg_carousel6 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/101APPLE_IMG_1472-scaled.jpg" alt=""> -->
+            </div>
+            <div class="carousel-item">
+                <div class="bg-carousel bg_carousel7 w-100"></div>
+                <!-- <img class="d-block w-100" src="./image/23659368_679881932217861_3898386625625501613_n.jpg" alt=""> -->
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <section class="section">
+        <div class="btflex">
+            <div class="lop_1">
+                <img class="w-100" src="./image/DSC04417-1067x800.jpg" alt="">
+            </div>
+            <div class="lop_2  align-self-center" style="text-align: center;">
+                <h2><span class="posi_text">Mấy em còn nhớ cô chứ ??</span></h2>
+                <audio controls src="./image/videoplayback.mp3.m4a" autoplay loop preload="auto"></audio>
+                <figcaption style="margin-top: 10px;">Ngày ấy bạn và tôi</figcaption>
+            </div>
+        </div>
+
+    </section>
+    <section class="section">
+        <div class="btflex">
+            <div class="lop_3">
+                <img class="w-100" src="./image/DSC04442-1067x800.jpg" alt="">
+            </div>
+            <div class="lop_4  align-self-center">
+                <div style="margin: 10px 0; font-weight: bold; text-align: center;">Hành trình lục lọi tuổi thơ dữ dội
+                </div>
+                <img class="w-100" src="./image/1904211_584768614951552_1489802810_n.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <div class="bgr_img">
+        <div class="bgr_img_ab">
+            <h1><span style="color: #fff; font-size: 150%;">
+                    Xin chào các bạn 9/1 :))</span></h1>
+            <div class="w-100">
+                <div class="bgr_bt">QUẨY CUỐI NĂM
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="btflex" style="padding: 30px 0px;">
+        <div class="lop_5" style="overflow: hidden;">
+            <div class="bg_st bg_st-1"></div>
+        </div>
+        <div class="lop_6" style="overflow: hidden;">
+            <div class="bg_st bg_st-2"></div>
+        </div>
+        <!-- <div class="w-100"></div> -->
+        <div class="lop_7 " style="overflow: hidden;">
+            <div class="bg_st bg_st-3"></div>
+        </div>
+        <div class="lop_8" style="overflow: hidden;">
+            <div class="bg_st bg_st-4"></div>
+        </div>
+    </div>
+    <div class="btflex">
+        <div class="lop_9">
+            <div class="lop_9_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-5" style="font-size:40px ;color: #fff; text-align: center;">
+                    <div style="padding-top: 250px;">LUYỆN LÀM THẦN BÀI</div>
+
+                </div>
+            </div>
+            <div class="lop_9_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-6"></div>
+            </div>
+
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-9"></div>
+            </div>
+
+        </div>
+        <div class="lop_10" style="overflow: hidden;">
+            <div class="lop_9_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-7"></div>
+            </div>
+
+            <div class="lop_9_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-8"></div>
+            </div>
+
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-10"></div>
+            </div>
+
+        </div>
+    </div>
+    <div style="padding: 30px 0px;" class="btflex">
+        <div class="lop_11 ">
+            <div class="lop_9_st " style="overflow: hidden;">
+                <div class="bg_st bg_st-11"></div>
+            </div>
+            <div class="btflex lop_9_st">
+                <div class="lop_12 " style="overflow: hidden;">
+                    <div class="bg_st bg_st-12"></div>
+                </div>
+                <div class="lop_12" style="overflow: hidden;">
+                    <div class="bg_st bg_st-13"></div>
+                </div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-14"></div>
+            </div>
+        </div>
+        <div class="lop_13">
+            <div class="lop_9_st " style="overflow: hidden;">
+                <div class="bg_st bg_st-15"></div>
+            </div>
+            <div class="lop_9_st " style="overflow: hidden;">
+                <div class="bg_st bg_st-16"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-17"></div>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div class="btflex lop_9_st ">
+            <div style="overflow: hidden;" class=" lop_14 ">
+                <div class="bg_st bg_st-18"></div>
+            </div>
+            <div style="overflow: hidden;" class=" lop_15 ">
+                <div class=" bg_st-19" style="color: #fff; text-align: center; font-size: 30px;">
+                    <div class="up_img">Muốn xem thêm hình các
+                        sư huynh up lên đây nhé</div>
+
+                </div>
+            </div>
+        </div>
+        <div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-20"></div>
+            </div>
+        </div>
+    </div>
+    <div class="btflex" style="padding: 30px 0px 0px 0px;">
+        <div class="lop_16  ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-21"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-22"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-23"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-24"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-25"></div>
+            </div>
+        </div>
+        <div class="lop_17  ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-26"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-27"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-28"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-29"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-30"></div>
+            </div>
+        </div>
+        <div class="lop_18  ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-31"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-32"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-33"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-34"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-35"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-36"></div>
+            </div>
+        </div>
+    </div>
+    <div class="btflex">
+        <div class="lop_19 repo_w100 w-33 ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-37"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-38"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-39"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-40"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-41"></div>
+            </div>
+        </div>
+        <div class="lop_20 repo_w100 w-33 ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-42"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-43"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-44"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-45"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-46"></div>
+            </div>
+        </div>
+        <div class="lop_21 repo_w100 w-34 ">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-47"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-48"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-49"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-50"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-51"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-52"></div>
+            </div>
+        </div>
+    </div>
+    <div class="btflex" style="padding: 10px 0px;">
+        <div class="lop_22 repo_w100 w-33">
+            <div class="lop_22_st " style="overflow: hidden;">
+                <div class="bg_st bg_st-53"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-54"></div>
+            </div>
+
+        </div>
+        <div class="lop_23 ">
+            <div style="overflow: hidden;">
+                <div class=" bg_st-55"
+                    style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 25px 0;">
+                    <span style="font-size: 26px; color: #000;">THỜI ĐI HỘI AN BẰNG XE ĐẠP :))</span>
+
+                    <audio controls src="./image/y2mate.com - Lynk Lee  Tạm biệt nhé ft Phúc Bằng Official MV.mp3"
+                        autoplay loop preload="auto"></audio>
+                    <figcaption>Tạm biệt nhé</figcaption>
+                </div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-56"></div>
+            </div>
+
+        </div>
+        <div class="lop_24 ">
+            <div class="lop_22_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-57"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-58"></div>
+            </div>
+
+        </div>
+    </div>
+    <div
+        style="background-color: #7a8d11; height: 200px; width: 100%; color: #fff; font-size: 34px; text-align: center;">
+        <div style="padding-top: 50px;">
+            Hẹn ngày tái ngộ các sư huynh - sư muội <i class="fa-solid fa-face-smile" style="color: #FFD43B;"></i>
+        </div>
+
+    </div>
+    <div class="btflex" style="padding: 20px 0px;">
+        <div class="lop_25">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-59"></div>
+            </div>
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-60"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-61"></div>
+            </div>
+
+        </div>
+
+        <div class="lop_26">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-62"></div>
+            </div>
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-63"></div>
+            </div>
+            <div class="lop_25_st mit_test"
+                style="font-size: 30px; color: #fff; text-align: center;background: #d26e4b;">
+                <div class="mit_test_repo">NHỚ DỊP ĐI ĂN QUÁN CÂY MÍT <img src="./image/icons8-smile-48.png" alt="">
+                </div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-65"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="btflex">
+        <div class="lop_27">
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-66"></div>
+            </div>
+        </div>
+
+        <div class="lop_28 ">
+
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-67"></div>
+            </div>
+
+
+        </div>
+        <div class="lop_29 ">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-68"></div>
+            </div>
+
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-69"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="btflex" style="padding: 20px 0px;">
+        <div class="lop_30 ">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-70"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-71"></div>
+            </div>
+        </div>
+
+        <div class="lop_31 ">
+
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-72"></div>
+            </div>
+            <div style="overflow: hidden;">
+                <div class="bg_st bg_st-73"></div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="btflex">
+        <div class="lop_32 ">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-74"></div>
+            </div>
+        </div>
+
+        <div class="lop_33 ">
+            <div class="lop_25_st" style="overflow: hidden;">
+                <div class="bg_st bg_st-75"></div>
+            </div>
+        </div>
+
+    </div>
+    <div style="background: #fff; text-align: center; height: 500px;">
+        <div class="pt-5">
+            <div class="pb-3" style="color: #000; font-size: 30px;" >CẬP NHẬT HÌNH MỚI NHÉ CÁC HUYNH MUỘI </div>
+            <div class="w-100 position-relative " style="height: 60px;display: flex; justify-content:center">
+                <div class=" reposi_ap">
+                    <a style="color: #fff;font-size: 20px;white-space: nowrap; " href='https://docs.google.com/forms/d/e/1FAIpQLSdd91Yy_VCpozDen3Yeb1r_srhrFoKsnVDX9XVkNBHeXLb-2Q/viewform?usp=header'>UP HÌNH MỚI LÊN TẠI ĐÂY </a>
+                </div>
+            </div>
+
+        </div>
+        <div>
+          <iframe style='width:100%;height:100vh;' src="https://drive.google.com/embeddedfolderview?id=1FSvYt3En110MDIzrKiJkbEG8_2GDUwtVgsV4Wi6WledM9jbCzhlIJoLenxx0DQDdU13KUPmz#grid" >
+</iframe>
+        </div>
+    </div>
+</body>
+
+</html>
